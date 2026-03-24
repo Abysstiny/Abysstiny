@@ -23,7 +23,7 @@ Here are some ideas to get you started:
       <td width="80%">
 <div align="center"><i>👩 she/her • 🌐 EN</i></div>
          <br><br>Just a girl who loves to doodle!
-        *This page is a work-in-progress; please ignore the mess! ♥*
+        <br><br>*This page is a work-in-progress; please ignore the mess! ♥*
 
   </td>
   <td width="20%">
